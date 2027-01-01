@@ -1,171 +1,60 @@
 <!DOCTYPE html>
 <html lang="en">
-<link rel="stylesheet" href="style.css"></head>
+<head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>K-POP WORLD</title>
-
-    <style>
-        * {
-            box-sizing: border-box;
-        }
-
-        <script src="script.js"></script>body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background: #100d1c;
-            color: white;
-        }
-
-        header {
-            background: #211535;
-            padding: 25px;
-            text-align: center;
-        }
-
-        header h1 {
-            color: #e6aaff;
-            font-size: 38px;
-            margin: 0;
-        }
-
-        header p {
-            color: #d4c5e8;
-        }
-
-        nav {
-            background: #35204b;
-            padding: 15px;
-            text-align: center;
-        }
-
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin: 10px;
-            display: inline-block;
-        }
-
-        .hero {
-            padding: 65px 20px;
-            text-align: center;
-            background: linear-gradient(135deg, #54266e, #211535);
-        }
-
-        .hero h2 {
-            font-size: 36px;
-        }
-
-        .news {
-            padding: 30px;
-            max-width: 1000px;
-            margin: auto;
-        }
-
-        .news h2 {
-            color: #e6aaff;
-        }
-
-        .article {
-            background: #241a35;
-            border-radius: 15px;
-            padding: 20px;
-            margin: 20px 0;
-        }
-
-        .article img {
-            width: 100%;
-            max-height: 350px;
-            object-fit: cover;
-            border-radius: 10px;
-        }
-
-        .category {
-            color: #e6aaff;
-            font-weight: bold;
-        }
-
-        footer {
-            background: #211535;
-            padding: 25px;
-            text-align: center;
-            color: #cbbbdc;
-        }
-    </style>
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
     <header>
         <h1>✦ K-POP WORLD ✦</h1>
-        <p>Your global destination for K-pop news!</p>
+        <p>Your global source for K-pop news!</p>
     </header>
 
     <nav>
-        <a href="#">Home</a>
-        <a href="#news">K-pop News</a>
+        <a href="#news">News</a>
         <a href="#comebacks">Comebacks</a>
-        <a href="#debut">Debuts</a>
-        <a href="#music">Music Releases</a>
+        <a href="#debuts">Debuts</a>
+        <a href="#tours">World Tours</a>
         <a href="#awards">Awards</a>
-        <a href="#concerts">Concerts</a>
     </nav>
 
-    <section class="hero">
-        <h2>WELCOME TO K-POP WORLD!</h2>
-        <p>Discover the latest news, comebacks, debuts and music releases.</p>
-    </section>
+    <main>
+        <section class="hero">
+            <h2>WELCOME TO K-POP WORLD!</h2>
+            <p>All the latest news from the world of K-pop.</p>
+        </section>
 
-    <main class="news" id="news">
-        <h2>📰 Latest K-pop News</h2>
+        <section class="news" id="news">
+            <h2>Latest News</h2>
+            <article class="article">
+                <h3>Welcome to K-POP WORLD!</h3>
+                <p>Your new destination for K-pop news, music and entertainment.</p>
+            </article>
+        </section>
 
-        <article class="article">
-            <p class="category">K-POP NEWS</p>
-            <h3>Welcome to K-POP WORLD!</h3>
-            <p class="date">December 31, 2026</p>
-            <p>
-                Your new destination for everything K-pop!
-                Discover exciting news about your favourite idols
-                and groups.
-            </p>
-            <p><strong>Stay tuned for more updates!</strong></p>
-        </article>
+        <section class="news" id="comebacks">
+            <h2>Comeback News</h2>
+        </section>
 
-        <article class="article" id="comebacks">
-            <p class="category">COMEBACK NEWS</p>
-            <h3>New comebacks are coming!</h3>
-            <p>Follow K-POP WORLD to discover the latest comeback announcements.</p>
-        </article>
+        <section class="news" id="debuts">
+            <h2>Debut News</h2>
+        </section>
 
-        <article class="article" id="debut">
-            <p class="category">DEBUT NEWS</p>
-            <h3>Discover new K-pop groups</h3>
-            <p>Meet the next generation of K-pop idols!</p>
-        </article>
+        <section class="news" id="tours">
+            <h2>World Tours</h2>
+        </section>
 
-        <article class="article" id="music">
-            <p class="category">MUSIC RELEASES</p>
-            <h3>New music and albums</h3>
-            <p>Discover new songs, albums and music videos.</p>
-        </article>
-
-        <article class="article" id="awards">
-            <p class="category">K-POP AWARDS</p>
-            <h3>Celebrating K-pop artists</h3>
-            <p>Follow award ceremonies and exciting results.</p>
-        </article>
-
-        <article class="article" id="concerts">
-            <p class="category">CONCERT NEWS</p>
-            <h3>Concerts and world tours</h3>
-            <p>Discover concert announcements and tour news.</p>
-        </article>
+        <section class="news" id="awards">
+            <h2>K-pop Awards</h2>
+        </section>
     </main>
 
     <footer>
-        <p>© 2026 K-POP WORLD. All rights reserved.</p>
-        <p>Made for K-pop fans 💜</p>
+        © K-POP WORLD
     </footer>
 
+    <script src="script.js"></script>
 </body>
 </html>
